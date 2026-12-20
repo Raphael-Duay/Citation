@@ -1,42 +1,95 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Albert Einstein</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caacupe+One&display=swap" rel="stylesheet">
+    <title>Citation - Albert Einstein</title>
 
     <style>
 
-        /* Typographie */
+        /* Style général de la page */
 
-        body{font-family: "Caacupe One", sans-serif;}
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
 
-        h1{
-            font-size: 5w;
-            padding: 2rem;
-            text-indent: -0.4em;
+            /* IMAGE D'ARRIÈRE-PLAN */
+            background:
+                linear-gradient(
+                    rgba(0, 0, 0, 0.45),
+                    rgba(0, 0, 0, 0.45)
+                ),
+                url("imagination.jpg") no-repeat center center fixed;
+
+            background-size: cover;
+
+            /* Position du contenu */
+            display: flex;
+            justify-content: center;
+            align-items: center;
         }
-        p{
-            font-weight: 200;
-            text-align: right;
-            padding: 2rem;
+
+        /* Contenu principal */
+
+        main {
+            max-width: 850px;
+            padding: 30px;
+            text-align: center;
         }
 
-        /* Couleur */
+        /* Citation */
 
-        body{}
+        .citation {
+            color: white;
+            font-size: 48px;
+            font-weight: normal;
+            line-height: 1.4;
+        }
+
+        /* Auteur */
+
+        .auteur {
+            color: white;
+            font-size: 16px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-top: 40px;
+        }
+
+        /* Adaptation pour les petits écrans */
+
+        @media (max-width: 600px) {
+
+            .citation {
+                font-size: 30px;
+            }
+
+            main {
+                padding: 20px;
+            }
+
+        }
 
     </style>
-
 </head>
+
 <body>
 
-<h1>“L'imagination est plus importante que le savoir.”</h1>
-<p>— Albert Einstein </p>
+    <main>
+
+        <h1 class="citation">
+            L'imagination est plus importante que le savoir.
+        </h1>
+
+        <p class="auteur">
+            Albert Einstein
+        </p>
+
+    </main>
 
 </body>
 </html>

@@ -1,42 +1,122 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Oscar Wilde</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caacupe+One&display=swap" rel="stylesheet">
+    <title>Citation - Oscar Wilde</title>
+
+    <!-- Polices Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
 
     <style>
 
-        /* Typographie */
+        /* Style général */
 
-        body{font-family: "Caacupe One", sans-serif;}
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background-color: #F3EEE8;
+            color: #292522;
+            font-family: "DM Sans", Arial, sans-serif;
 
-        h1{
-            font-size: 5w;
-            padding: 2rem;
-            text-indent: -0.4em;
+            display: flex;
+            justify-content: center;
+            align-items: center;
         }
-        p{
-            font-weight: 200;
-            text-align: right;
-            padding: 2rem;
+
+        /* Zone principale */
+
+        main {
+            max-width: 850px;
+            padding: 30px;
+            text-align: center;
         }
 
-        /* Couleur */
+        /* Première partie de la citation */
 
-        body{}
+        .debut {
+            font-size: 25px;
+            line-height: 1.5;
+            font-weight: normal;
+        }
+
+        /* Mot YOURSELF mis en valeur */
+
+        .yourself {
+            display: block;
+            font-family: "Playfair Display", Georgia, serif;
+            font-size: 100px;
+            font-style: italic;
+            font-weight: 600;
+            color: #A45D52;
+            line-height: 1.2;
+            margin: 15px 0;
+        }
+
+        /* Fin de la citation */
+
+        .fin {
+            font-size: 25px;
+            line-height: 1.5;
+            font-weight: normal;
+        }
+
+        /* Nom de l'auteur */
+
+        .auteur {
+            margin-top: 55px;
+            font-size: 13px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #82746D;
+        }
+
+        /* Adaptation pour les petits écrans */
+
+        @media (max-width: 600px) {
+
+            .yourself {
+                font-size: 55px;
+            }
+
+            .debut,
+            .fin {
+                font-size: 19px;
+            }
+
+            main {
+                padding: 20px;
+            }
+
+        }
 
     </style>
-
 </head>
+
 <body>
 
-<h1>“Be yourself, everyone else is already taken.”</h1>
-<p>— Oscar Wilde </p>
+    <main>
+
+        <p class="debut">
+            Be
+        </p>
+
+        <span class="yourself">
+            yourself
+        </span>
+
+        <p class="fin">
+            everyone else is already taken.
+        </p>
+
+        <p class="auteur">
+            Oscar Wilde
+        </p>
+
+    </main>
 
 </body>
 </html>

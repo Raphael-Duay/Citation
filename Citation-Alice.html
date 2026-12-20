@@ -1,40 +1,96 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alice Parizeau</title>
+
+    <title>Citation - Alice Parizeau</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Montserrat&display=swap" rel="stylesheet">
 
     <style>
 
-        /* Typographie */
+        /* Style de la page */
 
-        body{font-family: "arial", sans-serif;}
-
-        h1{
-            font-size: 5w;
-            padding: 2rem;
-            text-indent: -0.4em ;
+        body {
+            background-color: #b4ff91;
+            color: #2a452b;
+            font-family: "Montserrat", sans-serif;
+            margin: 0;
+            padding: 30px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
         }
-        p{
-            font-weight: 200;
-            text-align: right;
-            padding: 2rem ;
+
+
+        main {
+            max-width: 700px;
+            text-align: center;
         }
 
-        /* Couleur */
+        /* Décoration */
 
-        body{
-            
+        .ligne {
+            width: 60px;
+            height: 2px;
+            background-color: #004907;
+            margin: 30px auto;
+        }
+
+        /* Citation */
+
+        .citation {
+            font-family: "Playfair Display", serif;
+            font-size: 38px;
+            font-weight: normal;
+            line-height: 1.5;
+            margin: 30px 0;
+        }
+
+        .auteur {
+            color: #850bbe;
+            font-size: 41px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-top: 60px;
         }
 
     </style>
-
 </head>
+
 <body>
 
-<h1>“Ce qui est le plus important dans la vie, c'est de donner à quelqu'un un peu de bonheur.”</h1>
-<p>— Alice Parizeau </p>
+    <main>
+
+        <div class="ligne"></div>
+
+        <h1 class="citation">
+            Ce qui est le plus important dans la vie,
+            c'est de donner à quelqu'un un peu de bonheur.
+        </h1>
+
+        <div class="ligne"></div>
+
+        <p class="auteur">
+            Alice Parizeau
+        </p>
+
+    </main>
+
+    <!-- navigation -->
+    <link rel="stylesheet" href="nav.css">
+    <nav id="panel">
+        <a href="">Prev</a>
+        <a href="index.html">Home</a>
+        <a href="">Next</a>
+    </nav>
+    <!-- navigation -->
 
 </body>
 </html>
