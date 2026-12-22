@@ -10,38 +10,30 @@
 
     <style>
 
-        /* Style général de la page */
+        body {
+            margin: 0;
+             min-height: 100vh;
+            background-color: #111;
+            background-image: url("imagination.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
 
         body {
             margin: 0;
             min-height: 100vh;
             font-family: Arial, sans-serif;
-
-            /* IMAGE D'ARRIÈRE-PLAN */
-            background:
-                linear-gradient(
-                    rgba(0, 0, 0, 0.45),
-                    rgba(0, 0, 0, 0.45)
-                ),
-                url("imagination.jpg") no-repeat center center fixed;
-
-            background-size: cover;
-
-            /* Position du contenu */
             display: flex;
             justify-content: center;
             align-items: center;
         }
-
-        /* Contenu principal */
 
         main {
             max-width: 850px;
             padding: 30px;
             text-align: center;
         }
-
-        /* Citation */
 
         .citation {
             color: white;
@@ -50,28 +42,12 @@
             line-height: 1.4;
         }
 
-        /* Auteur */
-
         .auteur {
             color: white;
             font-size: 16px;
             letter-spacing: 4px;
             text-transform: uppercase;
             margin-top: 40px;
-        }
-
-        /* Adaptation pour les petits écrans */
-
-        @media (max-width: 600px) {
-
-            .citation {
-                font-size: 30px;
-            }
-
-            main {
-                padding: 20px;
-            }
-
         }
 
     </style>

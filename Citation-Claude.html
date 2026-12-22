@@ -10,16 +10,13 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
 
     <style>
 
-        /* Paramètres généraux */
-
         body {
-            background-color: #EDE9DF;
-            color: #263D32;
+            background-color: #0c57a2;
+            color: #8bbae9;
             font-family: "DM Sans", sans-serif;
 
             margin: 0;
@@ -32,44 +29,26 @@
             align-items: center;
         }
 
-        /* Cadre principal */
-
         .cadre {
             width: 75%;
             max-width: 650px;
 
             padding: 3rem;
 
-            border: 2px solid #263D32;
+            border: 2px solid #8bbae9;
 
-            background-color: #F8F5ED;
+            background-color: #0e5193;
 
             text-align: center;
 
             position: relative;
         }
 
-        /* Deuxième cadre intérieur */
-
         .cadre-interieur {
-            border: 1px solid #B49A6C;
+            border: 1px solid #8bbae9;
 
             padding: 3rem 2rem;
         }
-
-        /* Petit titre */
-
-        .categorie {
-            font-size: 0.75rem;
-            letter-spacing: 0.2rem;
-            text-transform: uppercase;
-
-            color: #8B7652;
-
-            margin-bottom: 2rem;
-        }
-
-        /* Citation */
 
         .citation {
             font-family: "Cormorant Garamond", serif;
@@ -79,12 +58,10 @@
 
             line-height: 1.25;
 
-            color: #263D32;
+            color: #8bbae9;
 
             margin: 1.5rem 0;
         }
-
-        /* Auteur */
 
         .auteur {
             font-family: "DM Sans", sans-serif;
@@ -94,35 +71,14 @@
 
             text-transform: uppercase;
 
-            color: #8B7652;
+            color: #8bbae9;
 
             margin-top: 2.5rem;
         }
 
-        /* Petit élément décoratif */
-
         .ornement {
             font-size: 1.5rem;
-            color: #B49A6C;
-        }
-
-        /* Adaptation aux petits écrans */
-
-        @media (max-width: 600px) {
-
-            .cadre {
-                width: 85%;
-                padding: 1rem;
-            }
-
-            .cadre-interieur {
-                padding: 2rem 1rem;
-            }
-
-            .citation {
-                font-size: 2rem;
-            }
-
+            color: #8bbae9;
         }
 
     </style>
@@ -135,16 +91,12 @@
 
         <article class="cadre-interieur">
 
-            <p class="categorie">
-                Réflexion sur la vie
-            </p>
-
             <div class="ornement">
                 ✳
             </div>
 
             <h1 class="citation">
-                [Insérer ici la citation exacte de Claude Rubillard]
+                Le plaisir, ce n'est pas la vie. Comme c'est vide, quand l'amour n'est pas là à qui servir de cadre.
             </h1>
 
             <div class="ornement">
@@ -159,6 +111,14 @@
 
     </main>
 
-</body>
+	<!-- navigation -->
+    <link rel="stylesheet" href="nav.css">
+    <nav id="panel">
+        <a href="Citation-Einstein.html">Prev</a>
+        <a href="index.html">Home</a>
+        <a href="Citation-Marie.html">Next</a>
+    </nav>
+    <!-- navigation -->
 
+</body>
 </html>
