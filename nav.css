@@ -1,3 +1,6 @@
+nav{
+	font-family: system-ui;
+}
 nav#panel{
 	background-color: aqua;
 	border: 1px solid #f1357A;
@@ -21,3 +24,19 @@ nav#panel a:hover{
 nav#panel s:visited{
 	text-decoration: line-through;
 }
+
+
+
+
+
+
+
+/* nav#panel{
+	border: 1px solid #f1357A;
+}
+nav#panel a {
+	color: #f1357A;
+}
+nav#panel a:hover{
+	background-color: #f1357A;
+} */
